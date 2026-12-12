@@ -1,5 +1,9 @@
 # Laravel Go Ban
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ban?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ban/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ban/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ban/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ban?style=flat-square)](LICENSE.md)
+
 Ban and unban any model of a [Laravel for Go](https://go.laravel.com) app: a ban row per ban (who, why, until when), a `banned_at` column on the model's own table, middleware that keeps banned users out, and a command that lifts expired bans.
 
 Go take on [cybercog/laravel-ban](https://github.com/cybercog/laravel-ban). Go has no model classes, so a model is a `Subject`: its table and its id. The table is the morph type stored in `bans.bannable_type`.
